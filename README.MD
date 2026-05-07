@@ -6,7 +6,9 @@ This is a TypeScript assignment project focused on practicing core concepts like
 
 What’s Included
 
-- Generics examples
+- Types
+- Functions
+- Generics
 - Object-Oriented Programming (OOP)
 - Type safety practice
 
